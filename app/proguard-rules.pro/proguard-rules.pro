@@ -1,0 +1,2 @@
+-keepattributes Signature,*Annotation*,InnerClasses,EnclosingMethod
+-dontwarn org.osmdroid.**
